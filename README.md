@@ -2,6 +2,10 @@
 
 > Parte dos meus estudos em plataformas, confiabilidade e IA. Veja o [índice completo](https://github.com/antdelojpe).
 
+## Posição na trilha
+
+**Trilha 1 de 6.** Base de todas as outras. Pré-requisito: nenhum. Próxima: [DevOps](https://github.com/antdelojpe/devops).
+
 ## Objetivo
 
 Construir software de qualidade, a base para criar plataformas, automações e soluções de IA que sejam confiáveis e fáceis de manter.
