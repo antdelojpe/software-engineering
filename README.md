@@ -4,7 +4,7 @@
 
 ## Posição na trilha
 
-**Trilha 1 de 6.** Base de todas as outras. Pré-requisito: nenhum. Próxima: [DevOps](https://github.com/antdelojpe/devops).
+**Trilha 3 de 6.** Transversal: estude em paralelo desde o início, e é obrigatória antes de [Platform Engineering](https://github.com/antdelojpe/platform-engineering), [AIOps](https://github.com/antdelojpe/aiops) e [AI Engineer](https://github.com/antdelojpe/ai-engineer). Anterior: [SRE](https://github.com/antdelojpe/site-reliability-engineer).
 
 ## Objetivo
 
