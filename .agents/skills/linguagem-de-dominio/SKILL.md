@@ -10,4 +10,4 @@ description: Alinha termos de domínio entre issues, código, configuração, do
 3. Considere a compatibilidade antes de sugerir renomear um campo público. Quando houver um contrato estabelecido, alinhe a explicação e os exemplos à nomenclatura dele.
 4. Entregue um glossário curto com termo, definição e exemplo verificável. Ao aplicar as decisões no repositório, atualize os pontos afetados e reutilize o glossário existente quando houver um.
 
-No laboratório de rollout, `Updated` conta réplicas na versão desejada e `Available` conta réplicas disponíveis. Para afirmar que uma réplica satisfaz os dois critérios, use a contagem da interseção. Em OpenTelemetry, preserve os termos do componente e das convenções adotadas pelo projeto ao descrever atributos, sinais e pipelines.
+Ao descrever um rollout, diferencie réplicas na versão desejada, réplicas disponíveis e réplicas que satisfazem os dois critérios. Em OpenTelemetry, preserve os termos do componente e das convenções adotadas pelo projeto ao descrever atributos, sinais e pipelines.

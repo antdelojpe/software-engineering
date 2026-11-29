@@ -1,6 +1,6 @@
 ---
 name: tdd-contratos-go
-description: Implementa ou ensina TDD para mudanças de comportamento em Go, com testes pelo contrato público e ciclos curtos de feedback. Use em laboratórios, módulos de plataforma ou componentes Go do OpenTelemetry Collector.
+description: Aplica TDD a mudanças de comportamento em Go, com testes pelo contrato público e ciclos curtos de feedback. Use em módulos de plataforma ou componentes Go do OpenTelemetry Collector.
 ---
 
 # TDD para contratos em Go
@@ -11,4 +11,4 @@ description: Implementa ou ensina TDD para mudanças de comportamento em Go, com
 4. Implemente o comportamento, rode o teste direcionado e depois `go test ./...` no módulo, ou o comando equivalente do projeto. Refatore com a suíte verde quando houver uma simplificação concreta.
 5. Relate o comportamento verificado, os comandos executados e os resultados observados.
 
-No laboratório de rollout, duas réplicas atualizadas e duas disponíveis podem vir de conjuntos diferentes. Escreva um cenário em que apenas uma réplica satisfaz os dois critérios e o contrato exige `progressing`. Em um receiver, se o contrato mudar a validação de configuração, teste o erro pelo ponto de entrada usado pelo componente e inclua um caso válido quando essa fronteira estiver em risco.
+Em um receiver, se o contrato mudar a validação de configuração, teste o erro pelo ponto de entrada usado pelo componente e inclua um caso válido quando essa fronteira estiver em risco.

@@ -7,4 +7,4 @@ A skill [`$desenvolver-plataforma`](desenvolver-plataforma/SKILL.md) conduz uma 
 - [`$tdd-contratos-go`](tdd-contratos-go/SKILL.md) para validar comportamento em Go.
 - [`$revisar-design-plataforma`](revisar-design-plataforma/SKILL.md) para revisar interfaces e módulos.
 
-As skills aplicam os fundamentos da palestra de Matt Pocock. [Notas e referência](../../notas/engenharia-assistida-por-ia.md)
+A ideia é aplicar descoberta de requisitos, linguagem de domínio, TDD e revisão de interfaces ao desenvolvimento de plataforma com agentes. [Software Fundamentals Matter More Than Ever, Matt Pocock](https://ai.engineer/talks/v4F1gFy-hqg-software-fundamentals-for-ai-coding.md)

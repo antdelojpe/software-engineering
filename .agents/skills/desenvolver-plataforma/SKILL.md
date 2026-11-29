@@ -22,5 +22,3 @@ Consulte as referências pertinentes à capacidade em questão. Quando uma mudan
 | Deployments, manifestos e rollouts | [Kubernetes](references/kubernetes.md) |
 | Receivers, pipelines e sinais | [OpenTelemetry](references/opentelemetry.md) |
 | Templates, catálogo e provisionamento | [Backstage e autosserviço](references/backstage.md) |
-
-Os fundamentos de descoberta, linguagem comum, TDD, módulos profundos e responsabilidade pelo design estão nas [notas da palestra de Matt Pocock](../../../notas/engenharia-assistida-por-ia.md).
