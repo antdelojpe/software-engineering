@@ -40,3 +40,4 @@ O conteúdo é adicionado aos poucos. Cada competência ganha uma nota curta em 
 
 1. Estude os [fundamentos e o fluxo de trabalho com agentes](notas/engenharia-assistida-por-ia.md).
 2. Pratique TDD e desenho de interfaces no [laboratório de avaliação de rollout em Go](labs/rollout-go/README.md).
+3. Use [`$desenvolver-plataforma`](.agents/skills/desenvolver-plataforma/SKILL.md) para uma mudança de ponta a ponta e mantenha as instruções no [catálogo de skills](.agents/skills/README.md).

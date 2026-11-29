@@ -2,6 +2,16 @@
 
 Na palestra *Software Fundamentals Matter More Than Ever*, Matt Pocock relaciona a eficácia dos agentes à facilidade de entender, testar e modificar o código. O laboratório desta trilha aplica essas ideias a uma decisão de Platform Engineering. [Palestra e transcrição no AI Engineer](https://ai.engineer/talks/v4F1gFy-hqg-software-fundamentals-for-ai-coding)
 
+## Estrutura da palestra
+
+| Tempo | Tema |
+| --- | --- |
+| 0:19 | Gerar código rapidamente pode acumular complexidade e encarecer mudanças futuras. |
+| 4:41 | Estabelecer um entendimento compartilhado do design com perguntas antes de transformar a ideia em plano ou issues. |
+| 6:49 | Construir uma linguagem de domínio comum para pessoas, agentes e código. |
+| 8:57 | Dar feedback frequente com verificações e TDD. Usar módulos com interfaces simples para facilitar testes de comportamento. |
+| 13:05 | Manter a responsabilidade pelo design e pelas interfaces, com delegação seletiva da implementação. |
+
 ## Fundamentos
 
 | Prática | Aplicação no laboratório |
@@ -15,6 +25,8 @@ Na palestra *Software Fundamentals Matter More Than Ever*, Matt Pocock relaciona
 | **Strategic Ownership** | Assuma as decisões sobre o contrato, o vocabulário, os limites do módulo e a aceitação do resultado. Delegue ao agente tarefas de implementação com critérios verificáveis. |
 
 ## Fluxo de trabalho com agentes
+
+Use [`$desenvolver-plataforma`](../.agents/skills/desenvolver-plataforma/SKILL.md) para aplicar os fundamentos da descoberta à entrega. O [catálogo de skills](../.agents/skills/README.md) também permite trabalhar cada prática separadamente.
 
 1. Peça ao agente que leia o código e os testes relevantes e descreva o comportamento atual com referências a arquivos.
 2. Defina o resultado em uma frase. Use perguntas do tipo *Grill Me* para resolver ambiguidades que mudam o contrato. Registre exemplos de sucesso, estado intermediário e entrada inválida.
