@@ -25,6 +25,7 @@ Legenda: `[ ]` não iniciada · `[~]` em andamento · `[x]` concluída.
 - [ ] Sistemas distribuídos (retries, consistência eventual, Saga, Outbox)
 - [ ] Qualidade de código e dívida técnica
 - [ ] Documentação técnica (C4, ADR)
+- [ ] Engenharia de software assistida por IA
 
 ## Como este repositório evolui
 
@@ -34,3 +35,8 @@ O conteúdo é adicionado aos poucos. Cada competência ganha uma nota curta em 
 
 - `notas/`: anotações por competência
 - `labs/`: laboratórios práticos, um por pasta
+
+## Engenharia de software assistida por IA
+
+1. Estude os [fundamentos e o fluxo de trabalho com agentes](notas/engenharia-assistida-por-ia.md).
+2. Pratique TDD e desenho de interfaces no [laboratório de avaliação de rollout em Go](labs/rollout-go/README.md).
